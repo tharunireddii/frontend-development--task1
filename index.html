@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alex Rivera — Frontend Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="80">
+
+  <!-- NAVBAR -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">AR<span class="dot">.</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+        <span class="toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero-section d-flex align-items-center">
+    <div class="hero-grid-bg"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-7 hero-text">
+          <p class="eyebrow">Available for work &middot; Mumbai, IN</p>
+          <h1 class="hero-heading">
+            I build things<br />
+            for the <span class="accent-word">web.</span>
+          </h1>
+          <p class="hero-sub">
+            Frontend developer crafting fast, accessible, and visually sharp digital experiences. I turn design systems into code that scales.
+          </p>
+          <div class="hero-cta d-flex flex-wrap gap-3 mt-4">
+            <a href="#projects" class="btn btn-primary-custom">View my work</a>
+            <a href="#contact" class="btn btn-ghost-custom">Get in touch</a>
+          </div>
+        </div>
+        <div class="col-lg-5 d-none d-lg-flex justify-content-end mt-5 mt-lg-0">
+          <div class="hero-card">
+            <div class="hero-card-inner">
+              <div class="code-window">
+                <div class="code-dots">
+                  <span></span><span></span><span></span>
+                </div>
+                <pre class="code-block"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> = {
+  <span class="c-key">name</span>: <span class="c-str">"Alex Rivera"</span>,
+  <span class="c-key">role</span>: <span class="c-str">"Frontend Dev"</span>,
+  <span class="c-key">skills</span>: [
+    <span class="c-str">"React"</span>, <span class="c-str">"JavaScript"</span>,
+    <span class="c-str">"CSS3"</span>, <span class="c-str">"Node.js"</span>
+  ],
+  <span class="c-key">available</span>: <span class="c-bool">true</span>
+};</code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">
+      <i class="bi bi-arrow-down-long"></i>
+    </a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row gy-5 align-items-center">
+        <div class="col-lg-5">
+          <div class="about-img-wrap">
+            <div class="about-img-placeholder">
+              <div class="avatar-initials">AR</div>
+            </div>
+            <div class="about-badge">
+              <span class="badge-num">2+</span>
+              <span class="badge-label">Years Experience</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 offset-lg-1">
+          <p class="section-eyebrow">About me</p>
+          <h2 class="section-heading">Turning ideas into interactive reality</h2>
+          <p class="body-text mt-3">
+            I'm a self-driven frontend developer with a sharp eye for design and a bias for clean, maintainable code. I work primarily in React and vanilla JS, and care deeply about performance, accessibility, and the small details that make an interface feel right.
+          </p>
+          <p class="body-text">
+            When I'm not coding, I'm exploring open-source tools, contributing to developer communities, or dissecting why certain UIs just feel better than others.
+          </p>
+          <div class="about-stats d-flex flex-wrap gap-4 mt-4">
+            <div class="stat-item">
+              <span class="stat-num">12+</span>
+              <span class="stat-desc">Projects shipped</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">8+</span>
+              <span class="stat-desc">APIs integrated</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num">100%</span>
+              <span class="stat-desc">Mobile-first</span>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary-custom mt-4">Download CV <i class="bi bi-download ms-1"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section-pad skills-section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">What I work with</p>
+        <h2 class="section-heading">Skills &amp; tools</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon html-icon"><i class="bi bi-filetype-html"></i></div>
+            <h5>HTML5</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:95%"></div></div>
+            <span class="skill-pct">95%</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon css-icon"><i class="bi bi-filetype-css"></i></div>
+            <h5>CSS3</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:90%"></div></div>
+            <span class="skill-pct">90%</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon js-icon"><i class="bi bi-filetype-js"></i></div>
+            <h5>JavaScript</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:88%"></div></div>
+            <span class="skill-pct">88%</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon react-icon"><i class="bi bi-arrow-repeat"></i></div>
+            <h5>React</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:80%"></div></div>
+            <span class="skill-pct">80%</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon node-icon"><i class="bi bi-server"></i></div>
+            <h5>Node.js</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:72%"></div></div>
+            <span class="skill-pct">72%</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon git-icon"><i class="bi bi-git"></i></div>
+            <h5>Git / GitHub</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:85%"></div></div>
+            <span class="skill-pct">85%</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon bs-icon"><i class="bi bi-bootstrap"></i></div>
+            <h5>Bootstrap</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:90%"></div></div>
+            <span class="skill-pct">90%</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-3">
+          <div class="skill-card">
+            <div class="skill-icon api-icon"><i class="bi bi-cloud-arrow-up"></i></div>
+            <h5>REST APIs</h5>
+            <div class="skill-bar"><div class="skill-fill" style="--fill:83%"></div></div>
+            <span class="skill-pct">83%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section-pad">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Selected work</p>
+        <h2 class="section-heading">Projects</h2>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-thumb thumb-1">
+              <span class="project-tag">API &middot; JS</span>
+            </div>
+            <div class="project-body">
+              <h4>Weather Dashboard</h4>
+              <p>Real-time weather app using OpenWeatherMap API with search, 5-day forecast and dynamic backgrounds.</p>
+              <div class="project-stack d-flex gap-2 flex-wrap mt-3">
+                <span class="stack-pill">JavaScript</span>
+                <span class="stack-pill">Fetch API</span>
+                <span class="stack-pill">CSS Grid</span>
+              </div>
+              <div class="project-links mt-4 d-flex gap-3">
+                <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-thumb thumb-2">
+              <span class="project-tag">React &middot; State</span>
+            </div>
+            <div class="project-body">
+              <h4>Task Manager App</h4>
+              <p>Kanban-style task board with drag-and-drop, local storage persistence and priority labeling.</p>
+              <div class="project-stack d-flex gap-2 flex-wrap mt-3">
+                <span class="stack-pill">React</span>
+                <span class="stack-pill">Hooks</span>
+                <span class="stack-pill">LocalStorage</span>
+              </div>
+              <div class="project-links mt-4 d-flex gap-3">
+                <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-thumb thumb-3">
+              <span class="project-tag">Full Stack</span>
+            </div>
+            <div class="project-body">
+              <h4>Movie Explorer</h4>
+              <p>Browse and search movies using TMDB API. Filter by genre, rating, and release year with infinite scroll.</p>
+              <div class="project-stack d-flex gap-2 flex-wrap mt-3">
+                <span class="stack-pill">React</span>
+                <span class="stack-pill">TMDB API</span>
+                <span class="stack-pill">Axios</span>
+              </div>
+              <div class="project-links mt-4 d-flex gap-3">
+                <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-thumb thumb-4">
+              <span class="project-tag">UI &middot; DOM</span>
+            </div>
+            <div class="project-body">
+              <h4>Quiz App</h4>
+              <p>Timed trivia quiz pulling questions from Open Trivia DB with difficulty levels and score tracking.</p>
+              <div class="project-stack d-flex gap-2 flex-wrap mt-3">
+                <span class="stack-pill">JavaScript</span>
+                <span class="stack-pill">Open Trivia API</span>
+                <span class="stack-pill">Bootstrap</span>
+              </div>
+              <div class="project-links mt-4 d-flex gap-3">
+                <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card">
+            <div class="project-thumb thumb-5">
+              <span class="project-tag">CSS &middot; Layout</span>
+            </div>
+            <div class="project-body">
+              <h4>E-Commerce UI Kit</h4>
+              <p>Pixel-perfect product listing page with cart drawer, responsive grid and micro-animations.</p>
+              <div class="project-stack d-flex gap-2 flex-wrap mt-3">
+                <span class="stack-pill">HTML5</span>
+                <span class="stack-pill">CSS3</span>
+                <span class="stack-pill">Vanilla JS</span>
+              </div>
+              <div class="project-links mt-4 d-flex gap-3">
+                <a href="#" class="proj-link"><i class="bi bi-box-arrow-up-right"></i> Live</a>
+                <a href="#" class="proj-link"><i class="bi bi-github"></i> Code</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card project-card--more d-flex align-items-center justify-content-center">
+            <div class="text-center">
+              <i class="bi bi-github more-icon"></i>
+              <p class="mt-3">More on GitHub</p>
+              <a href="#" class="btn btn-ghost-custom mt-2">View all repos</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section-pad contact-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <p class="section-eyebrow">Let's work together</p>
+          <h2 class="section-heading">Get in touch</h2>
+          <p class="body-text mt-3 mb-5">
+            I'm currently open to internship and freelance opportunities. Whether you have a project in mind or just want to connect &mdash; my inbox is open.
+          </p>
+        </div>
+      </div>
+      <div class="row g-4 justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="mb-4">
+              <label for="name" class="form-label-custom">Your name</label>
+              <input type="text" id="name" class="input-custom" placeholder="Jane Smith" required />
+            </div>
+            <div class="mb-4">
+              <label for="email" class="form-label-custom">Email address</label>
+              <input type="email" id="email" class="input-custom" placeholder="jane@example.com" required />
+            </div>
+            <div class="mb-4">
+              <label for="message" class="form-label-custom">Message</label>
+              <textarea id="message" class="input-custom" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary-custom w-100">Send message <i class="bi bi-send ms-2"></i></button>
+            <div id="formFeedback" class="form-feedback mt-3 d-none"></div>
+          </form>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <div class="contact-links d-flex flex-column gap-3 h-100 justify-content-center ps-lg-4">
+            <a href="mailto:alex@example.com" class="contact-link-item">
+              <i class="bi bi-envelope-fill"></i>
+              <span>alex@example.com</span>
+            </a>
+            <a href="#" class="contact-link-item">
+              <i class="bi bi-github"></i>
+              <span>github.com/alexrivera</span>
+            </a>
+            <a href="#" class="contact-link-item">
+              <i class="bi bi-linkedin"></i>
+              <span>linkedin/in/alexrivera</span>
+            </a>
+            <a href="#" class="contact-link-item">
+              <i class="bi bi-twitter-x"></i>
+              <span>@alexrivera_dev</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <span class="footer-brand">AR<span class="dot">.</span></span>
+      <p class="footer-copy mb-0">&copy; 2025 Alex Rivera. Built with HTML, CSS &amp; Bootstrap.</p>
+      <div class="footer-socials d-flex gap-3">
+        <a href="#" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
